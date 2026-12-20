@@ -68,8 +68,8 @@
     "projects": {
       "photok": {
         "tag": "Photo vault",
-        "platform": "Android",
-        "description": "Photok is a open source photo safe app. All data is encrypted locally on the device which stores them securely."
+        "platform": "iOS · Android",
+        "description": "Photok is an open source photo safe app for iOS and Android. All data is encrypted locally on the device which stores them securely."
       },
       "kolibriSuite": {
         "description": "Kolibri is a private Android messenger and its self-hosted server backend."
@@ -102,6 +102,7 @@
       "sourceServer": "Server source",
       "website": "Website",
       "download": "Download",
+      "downloadAppStore": "App Store",
       "downloadGooglePlay": "Google Play",
       "downloadFdroid": "F-Droid",
       "categoryApp": "App",
